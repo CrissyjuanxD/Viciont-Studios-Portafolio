@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": 30,
-    "updatedAt": "2026-12-03T23:56:11.464Z",
+    "version": 31,
+    "updatedAt": "2026-12-04T06:52:17.199Z",
     "updatedBy": "CrissyjuanxD"
   },
   "site": {
@@ -30,7 +30,7 @@
   "socials": {
     "youtube": "https://www.youtube.com/@ViciontStudios",
     "x": "https://x.com/viciontstudios",
-    "discord": "https://discord.gg/5GByZR27p"
+    "discord": "https://discord.gg/efnpSmPj84"
   },
   "about": {
     "title": "Sobre nosotros",
@@ -179,7 +179,7 @@
           ],
           "description": "Un hardcore en proceso para la 1.21.11 que se basa en la serie Permadeath de ElRichMC y en el Dedsafío de ElDed.\n\nCuenta con más de **10 bosses**, más de **100 cambios de dificultad**, dimensiones nuevas, mecánicas nuevas, misiones diarias y mucho más. Es un proyecto que aún no sale a la luz, pero que será un antes y un después para Viciont Studios.",
           "image": "assets/uploads/proyecto-viciont-hardcore-3-muqej3ws9kr.webp",
-          "link": "https://discord.gg/qZPUhPRtX",
+          "link": "https://discord.gg/efnpSmPj84",
           "linkLabel": "Descubre avances del servidor.",
           "hidden": false
         },
@@ -296,7 +296,7 @@
           ],
           "description": "Este server se hizo en colaboración con MeelHD,.\nFue un server en la 1.16.5 con mas de 80 Mods por descubrir, tuvo una buena actividad en el server con mas de 30 personas jugando.\n\nFue el primer servidor de mods que se hace a nombre de viciont studios.",
           "image": "assets/uploads/proyecto-nasheland-3-muqfqpv1bd5.webp",
-          "link": "https://discord.gg/8R6Ex4dfK",
+          "link": "https://discord.gg/efnpSmPj84",
           "linkLabel": "Descubre mas",
           "hidden": false
         },
@@ -311,7 +311,7 @@
           ],
           "description": "Un servidor hardcore que recreó la experiencia de Permadeath de ElRichMC, donde **40 jugadores** debían sobrevivir **28 días** para derrotar al Viciont Demon.\n\n8 jugadores sobrevivieron hasta el último día y al boss final.",
           "image": "assets/uploads/proyecto-viciont-hardcore-2-muqfu0eb3tl.webp",
-          "link": "https://discord.gg/qZPUhPRtX",
+          "link": "https://discord.gg/efnpSmPj84",
           "linkLabel": "Descubre mas del servidor.",
           "hidden": false
         },
@@ -326,7 +326,7 @@
           ],
           "description": "El primer SMP del estudio bien hecho. Se caracterizó por tener pequeños cambios de dificultad, mini eventos, un sistema de pranks y, sobre todo, un bonito **resource pack** que hacía que el juego se viera más vivo y con muchos detalles.",
           "image": "assets/uploads/proyecto-viciont-smp-2-muqfu0eb9h7.webp",
-          "link": "https://discord.gg/qZPUhPRtX",
+          "link": "https://discord.gg/efnpSmPj84",
           "linkLabel": "Descubre mas del servidor.",
           "hidden": false
         },
@@ -339,8 +339,8 @@
           ],
           "description": "Este fue el primer servidor de Viciont Studios.\nPrincipalmente solo jugaron 20 personas a este servidor, era prácticamente vanilla con algún par de plugins.\nDuro aproximadamente 2 semanas ya que tenia problemas de rendimiento.\nPero eso no nos detuvo a seguir haciendo proyectos para una comunidad que ama el juego.",
           "image": "assets/uploads/proyecto-viciont-smp-muqfzzxdubd.webp",
-          "link": "",
-          "linkLabel": "",
+          "link": "https://discord.gg/efnpSmPj84",
+          "linkLabel": "Descubre mas",
           "hidden": false
         }
       ]
